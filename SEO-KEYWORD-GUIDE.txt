@@ -1,0 +1,30 @@
+LESSONLOOM SEO KEYWORD GUIDE — INDIA FOCUS
+
+Keyword research notes
+The figures below are India monthly search estimates shown by RGB keyword trends (last measured 27 Oct 2026). Third-party estimates can vary by tool, date, language and match type; confirm in Google Keyword Planner before making campaign decisions.
+
+Relevant high-volume terms
+- online courses — about 49,500 searches/month in India. Broad term; use in relevant educational content and blog guides, not as the only homepage target.
+- online course platforms — about 12,100 searches/month in India. Closely aligned with LessonLoom's platform topic; prioritize on the homepage and platform-related pages.
+
+High-volume but NOT recommended as a target for the current offer
+- free online courses — about 60,500 searches/month in India. This is likely to attract people looking for free courses to take, not instructors looking for course-platform software. Do not target unless LessonLoom actually offers a catalogue of free courses.
+
+Page targeting
+Homepage: online course platform; online course platforms; online learning platform.
+Features: online course platform features; course creation tools; lesson management; learner progress tracking.
+Solutions: online course solutions; online learning platform for instructors; course delivery workflows.
+Pricing: online course platform pricing; course management pricing; course creator plans.
+Blog: online courses; online course creation; course launch tips; learner engagement.
+Contact: online course platform demo; online teaching software demo; course delivery support.
+About: LessonLoom; online course platform; course creators.
+Privacy: privacy policy; data handling; enquiry form privacy.
+
+Implementation rules
+- Use one primary search intent per page.
+- Include target phrases naturally in title, meta description, one relevant heading and useful page copy.
+- Do not repeat keywords unnaturally or add unrelated high-volume phrases.
+- The meta keywords tag is retained for the assessment only; Google Search does not use it for ranking.
+- Search volume is not a ranking guarantee. Keyword difficulty was not verified for India in this research.
+
+Source: RGB, Online Learning keyword trends, https://rgb.ir/en/trends/education/ (India country-level estimates displayed on page; last measured 27 Oct 2026).

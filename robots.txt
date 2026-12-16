@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fffstanza.github.io/seo-assessment-websites/03-online-course-platform/sitemap.xml
